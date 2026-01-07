@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" fill="none">
+  <defs>
+    <linearGradient id="notificationBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f8fafc"/>
+      <stop offset="100%" style="stop-color:#f1f5f9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main background -->
+  <rect width="800" height="600" fill="url(#notificationBg)"/>
+
+  <!-- Header bar -->
+  <rect width="800" height="70" fill="white" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Header title -->
+  <text x="30" y="45" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="600" fill="#1e293b">Notifications</text>
+
+  <!-- Header icons -->
+  <g transform="translate(740, 20)">
+    <!-- Settings icon -->
+    <circle cx="15" cy="15" r="20" fill="#f1f5f9"/>
+    <circle cx="15" cy="15" r="8" fill="none" stroke="#64748b" stroke-width="1.5"/>
+    <circle cx="15" cy="7" r="1.5" fill="#64748b"/>
+    <circle cx="22" cy="10" r="1.5" fill="#64748b"/>
+    <circle cx="22" cy="20" r="1.5" fill="#64748b"/>
+    <circle cx="15" cy="23" r="1.5" fill="#64748b"/>
+    <circle cx="8" cy="20" r="1.5" fill="#64748b"/>
+    <circle cx="8" cy="10" r="1.5" fill="#64748b"/>
+  </g>
+
+  <!-- Notification item 1 - Unread call -->
+  <g>
+    <rect x="20" y="90" width="760" height="85" fill="white" stroke="#e2e8f0" stroke-width="1" rx="8"/>
+
+    <!-- Unread indicator -->
+    <circle cx="30" cy="135" r="6" fill="#51B27B"/>
+
+    <!-- Icon -->
+    <rect x="45" y="115" width="40" height="40" fill="#e0f2fe" rx="8"/>
+    <path d="M60 125 Q65 130 70 135 M70 125 Q65 130 60 135" stroke="#0066CC" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Content -->
+    <text x="95" y="125" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1e293b">Incoming Call</text>
+    <text x="95" y="145" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#64748b">John Smith called • +1 (555) 123-4567</text>
+
+    <!-- Time -->
+    <text x="740" y="125" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#94a3b8" text-anchor="end">2 min ago</text>
+
+    <!-- Action buttons -->
+    <rect x="710" y="140" width="50" height="24" fill="#f1f5f9" rx="4"/>
+    <text x="735" y="155" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="500">Archive</text>
+  </g>
+
+  <!-- Notification item 2 - SMS message -->
+  <g>
+    <rect x="20" y="185" width="760" height="85" fill="white" stroke="#e2e8f0" stroke-width="1" rx="8"/>
+
+    <!-- Read indicator -->
+    <circle cx="30" cy="230" r="4" fill="#cbd5e1"/>
+
+    <!-- Icon -->
+    <rect x="45" y="210" width="40" height="40" fill="#fef3c7" rx="8"/>
+    <path d="M58 225 L72 225 M58 235 L72 235" stroke="#FF8A50" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Content -->
+    <text x="95" y="220" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1e293b">Text Message</text>
+    <text x="95" y="240" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#64748b">Sarah Johnson: "Hi! Is your office open today?"</text>
+
+    <!-- Time -->
+    <text x="740" y="220" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#94a3b8" text-anchor="end">15 min ago</text>
+
+    <!-- Action buttons -->
+    <rect x="710" y="235" width="50" height="24" fill="#f1f5f9" rx="4"/>
+    <text x="735" y="250" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="500">Archive</text>
+  </g>
+
+  <!-- Notification item 3 - Email alert -->
+  <g>
+    <rect x="20" y="280" width="760" height="85" fill="white" stroke="#e2e8f0" stroke-width="1" rx="8"/>
+
+    <!-- Read indicator -->
+    <circle cx="30" cy="325" r="4" fill="#cbd5e1"/>
+
+    <!-- Icon -->
+    <rect x="45" y="305" width="40" height="40" fill="#d4edda" rx="8"/>
+    <path d="M58 315 L72 315 M58 320 L72 320 M58 325 L72 325 M58 330 L72 330" stroke="#51B27B" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- Content -->
+    <text x="95" y="315" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1e293b">Email Alert</text>
+    <text x="95" y="335" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#64748b">New voicemail transcribed and emailed</text>
+
+    <!-- Time -->
+    <text x="740" y="315" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#94a3b8" text-anchor="end">45 min ago</text>
+
+    <!-- Action buttons -->
+    <rect x="710" y="330" width="50" height="24" fill="#f1f5f9" rx="4"/>
+    <text x="735" y="345" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="500">Archive</text>
+  </g>
+
+  <!-- Notification item 4 - Booking confirmation -->
+  <g>
+    <rect x="20" y="375" width="760" height="85" fill="white" stroke="#e2e8f0" stroke-width="1" rx="8"/>
+
+    <!-- Read indicator -->
+    <circle cx="30" cy="420" r="4" fill="#cbd5e1"/>
+
+    <!-- Icon -->
+    <rect x="45" y="400" width="40" height="40" fill="#e0e7ff" rx="8"/>
+    <path d="M55 410 L65 410 L65 420 L55 420 Z M60 415 L60 418 M62 415 L62 418 M58 415 L58 418 M64 415 L64 418" stroke="#0066CC" stroke-width="1.5" stroke-linecap="round" fill="#0066CC" opacity="0.5"/>
+
+    <!-- Content -->
+    <text x="95" y="410" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1e293b">Booking Confirmed</text>
+    <text x="95" y="430" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#64748b">Mike has booked an appointment on Dec 12</text>
+
+    <!-- Time -->
+    <text x="740" y="410" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#94a3b8" text-anchor="end">2 hrs ago</text>
+
+    <!-- Action buttons -->
+    <rect x="710" y="425" width="50" height="24" fill="#f1f5f9" rx="4"/>
+    <text x="735" y="440" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#64748b" text-anchor="middle" font-weight="500">Archive</text>
+  </g>
+
+  <!-- Bottom info bar -->
+  <rect x="20" y="470" width="760" height="100" fill="white" stroke="#e2e8f0" stroke-width="1" rx="8"/>
+  <text x="40" y="495" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Quick Stats</text>
+
+  <!-- Stats row 1 -->
+  <g>
+    <circle cx="45" cy="530" r="4" fill="#51B27B"/>
+    <text x="60" y="535" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#64748b">Total calls: 24</text>
+  </g>
+
+  <!-- Stats row 2 -->
+  <g>
+    <circle cx="250" cy="530" r="4" fill="#FF8A50"/>
+    <text x="265" y="535" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#64748b">Messages: 8</text>
+  </g>
+
+  <!-- Stats row 3 -->
+  <g>
+    <circle cx="450" cy="530" r="4" fill="#0066CC"/>
+    <text x="465" y="535" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#64748b">Unread: 1</text>
+  </g>
+
+  <!-- Stats row 4 -->
+  <g>
+    <circle cx="650" cy="530" r="4" fill="#51B27B"/>
+    <text x="665" y="535" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#64748b">Avg response: 2 min</text>
+  </g>
+</svg>

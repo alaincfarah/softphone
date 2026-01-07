@@ -1,0 +1,79 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="800" height="600" fill="#F6F6EC"/>
+
+  <!-- Tablet Device Frame -->
+  <rect x="200" y="80" width="400" height="520" rx="24" fill="#1F2937"/>
+  <rect x="212" y="92" width="376" height="496" rx="16" fill="#FFFFFF"/>
+
+  <!-- Screen Content Area -->
+  <rect x="232" y="120" width="336" height="440" rx="8" fill="#F9FAFB"/>
+
+  <!-- Kiosk Header -->
+  <rect x="232" y="120" width="336" height="60" rx="8" fill="#0066CC"/>
+  <text x="400" y="158" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Welcome! Tap to Begin</text>
+
+  <!-- Voice Wave Animation Indicator -->
+  <g transform="translate(400, 260)">
+    <circle cx="0" cy="0" r="50" fill="#0066CC" fill-opacity="0.1"/>
+    <circle cx="0" cy="0" r="35" fill="#0066CC" fill-opacity="0.2"/>
+    <circle cx="0" cy="0" r="20" fill="#0066CC" fill-opacity="0.3"/>
+    <!-- Microphone Icon -->
+    <path d="M0 -12 L0 4 M-8 4 C-8 10 8 10 8 4 M0 10 L0 16 M-6 16 L6 16" stroke="#0066CC" stroke-width="3" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- Form Fields Preview -->
+  <g transform="translate(252, 330)">
+    <!-- Name Field -->
+    <rect x="0" y="0" width="296" height="40" rx="6" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+    <text x="12" y="26" font-family="Arial, sans-serif" font-size="14" fill="#9CA3AF">Name</text>
+    <text x="100" y="26" font-family="Arial, sans-serif" font-size="14" fill="#1F2937">John Smith</text>
+    <circle cx="270" cy="20" r="10" fill="#51B27B"/>
+    <path d="M265 20 L268 23 L275 16" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+    <!-- Email Field -->
+    <rect x="0" y="52" width="296" height="40" rx="6" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+    <text x="12" y="78" font-family="Arial, sans-serif" font-size="14" fill="#9CA3AF">Email</text>
+    <text x="100" y="78" font-family="Arial, sans-serif" font-size="14" fill="#1F2937">john@email.com</text>
+    <circle cx="270" cy="72" r="10" fill="#51B27B"/>
+    <path d="M265 72 L268 75 L275 68" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+    <!-- Phone Field (in progress) -->
+    <rect x="0" y="104" width="296" height="40" rx="6" fill="#FFFFFF" stroke="#0066CC" stroke-width="2"/>
+    <text x="12" y="130" font-family="Arial, sans-serif" font-size="14" fill="#9CA3AF">Phone</text>
+    <text x="100" y="130" font-family="Arial, sans-serif" font-size="14" fill="#1F2937">555-123-</text>
+    <rect x="170" y="118" width="2" height="20" fill="#0066CC">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Real-time indicator -->
+  <g transform="translate(252, 500)">
+    <rect x="0" y="0" width="296" height="36" rx="18" fill="#51B27B" fill-opacity="0.1"/>
+    <circle cx="18" cy="18" r="6" fill="#51B27B"/>
+    <text x="32" y="23" font-family="Arial, sans-serif" font-size="12" fill="#51B27B" font-weight="bold">Listening... speak naturally</text>
+  </g>
+
+  <!-- Home Button -->
+  <circle cx="400" cy="568" r="16" fill="#374151"/>
+
+  <!-- Decorative Elements -->
+  <!-- Sound waves on left -->
+  <g transform="translate(100, 300)" opacity="0.3">
+    <path d="M0 0 Q20 -30 0 -60" stroke="#0066CC" stroke-width="3" fill="none"/>
+    <path d="M-15 10 Q15 -30 -15 -70" stroke="#0066CC" stroke-width="3" fill="none"/>
+    <path d="M-30 20 Q10 -30 -30 -80" stroke="#0066CC" stroke-width="3" fill="none"/>
+  </g>
+
+  <!-- Sound waves on right -->
+  <g transform="translate(700, 300)" opacity="0.3">
+    <path d="M0 0 Q-20 -30 0 -60" stroke="#0066CC" stroke-width="3" fill="none"/>
+    <path d="M15 10 Q-15 -30 15 -70" stroke="#0066CC" stroke-width="3" fill="none"/>
+    <path d="M30 20 Q-10 -30 30 -80" stroke="#0066CC" stroke-width="3" fill="none"/>
+  </g>
+
+  <!-- Accent dots -->
+  <circle cx="80" cy="150" r="8" fill="#FF8A50" opacity="0.6"/>
+  <circle cx="720" cy="450" r="12" fill="#51B27B" opacity="0.5"/>
+  <circle cx="100" cy="500" r="6" fill="#0066CC" opacity="0.4"/>
+</svg>
